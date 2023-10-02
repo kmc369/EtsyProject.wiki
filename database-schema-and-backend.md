@@ -1,3 +1,6 @@
+
+<img width="1440" alt="Screen Shot 2023-10-02 at 5 15 37 PM" src="https://github.com/kmc369/EtsyProject/assets/71105289/7fe4de74-3e7e-4b0a-8c33-16159bbc2e00">
+<img width="1440" alt="Screen Shot 2023-10-02 at 5 15 05 PM" src="https://github.com/kmc369/EtsyProject/assets/71105289/65895c1a-d5eb-4a5e-9473-2ff8c6935ac6">
 ## [Users]
 1. GET /api/users/
 

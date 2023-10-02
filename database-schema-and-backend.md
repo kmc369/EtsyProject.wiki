@@ -1,4 +1,44 @@
+# **Database Schema**
 
+## `users`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| username    | string    | not null,                 |
+| email       | string    | not null, unique          |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
+ 
+## `products`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| content     | string    | not null              |
+| userId      | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+| image       | file      | not null              |
+| image1      |file       | nullable              |
+* `userId` references `users` table
+
+
+
+* `userId` references `users` table
+* `prodcutId` references `product` table
+
+## `reviews`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| userId        | integer   | not null, foreign key          | 
+| product_Id    | integer   | foreign key                    |
+| stars         | integer   | nullable = false
+
+* `userId` references `users` table
+* `postId` references `posts` table
 
 ## [Users]
 1. GET /api/users/

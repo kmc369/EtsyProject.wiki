@@ -1,6 +1,6 @@
 
-[Users](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#users)
-[Sign Up](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#sign-up)
+# [Users](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#users)
+# [Sign Up](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#sign-up)
 As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 When I'm on the /signup page:
 I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
@@ -28,56 +28,56 @@ As a logged in user, I want to log out via an easy to find log out button on the
 While on any page of the site:
 I can log out of my account and be redirected to a page displaying recent FauxTweets.
 So that I can easily log out to keep my information secure.
-[1. FauxTweets]
+# Products
 
 As a logged in user, I want to be able to post new product.
-When I'm on the /new_product page:
-I can write and submit a new product.
-So that I can share my thoughts and memes with my friends.
+* When I'm on the /new_product page:
+* I can write and submit a new product.
+* So that I can share my thoughts and memes with my friends.
 
 As a logged in or logged out user, I want to be able to view a selection of the most recent products.
 
-When I'm on the /products page:
-I can view the ten most recently posted products.
-So that I can read and interact with them.
-As a logged in or logged out user, I want to be able to view a specific products and its associated reviews.
+* When I'm on the /products page:
+* I can view the ten most recently posted products.
+* So that I can read and interact with them.
+* As a logged in or logged out user, I want to be able to view a specific products and its associated reviews.
 
-When I'm on the /products/:id page:
-I can view the content of the product, as well as the associated reviews.
-So that I can read and interact with them, and add my reviews.
+* When I'm on the /products/:id page:
+* I can view the content of the product, as well as the associated reviews.
+* So that I can read and interact with them, and add my reviews.
 
 As a logged in user, I want to be able to edit my products by clicking an Edit button associated with the product anywhere that product appears.
-When I'm on the /products, /products/:id, or /users/:id/products pages:
-I can click "Edit" to make permanent changes to products I have posted.
-So that I can fix any errors I make in my products.
+* When I'm on the /products, /products/:id, or /users/:id/products pages:
+* I can click "Edit" to make permanent changes to products I have posted.
+* So that I can fix any errors I make in my products.
 
 As a logged in user, I want to be able to delete my products by clicking a Delete button associated with the product anywhere that prodcut appears.
 
-When I'm on the /products, /products/:id, or /users/:id/products pages:
-I can click "Delete" to permanently delete a product I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* When I'm on the /products, /products/:id, or /users/:id/products pages:
+* I can click "Delete" to permanently delete a product I have posted.
+* So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 
 
 As a logged in user, I want to be able to post new review.
 
-When I'm on the /review page:
-I should be able to click on the "create review" button.
-I can write and submit a new review on a product.
-So that I can share my reviews with my friends about that products.
+* When I'm on the /review page:
+* I should be able to click on the "create review" button.
+* I can write and submit a new review on a product.
+* So that I can share my reviews with my friends about that products.
 
 As a logged in or logged out user, I want to be able to view a selection of the most recent review on a product.
 
-When I'm on the /reviews page:
-I can view the ten most recently product reviews.
+* When I'm on the /reviews page:
+* I can view the ten most recent product reviews.
 
 As a logged in user, I want to be able to edit my reviews by clicking an Edit button associated with the product.
-When I'm on the /review/:id, or /users/:id/reviews pages:
-I can click "Edit" to make permanent changes to reviews that I have posted.
-So that I can fix any errors I make in my reviews.
+* When I'm on the /review/:id, or /users/:id/reviews pages:
+* I can click "Edit" to make permanent changes to reviews that I have posted.
+* So that I can fix any errors I make in my reviews.
 
 As a logged in user, I want to be able to delete my reviews by clicking a Delete button associated with the product.
 
-When I'm on the /reviews/:id, or /users/:id/reviews pages:
-I can click "Delete" to permanently delete a Comment I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* When I'm on the /reviews/:id, or /users/:id/reviews pages:
+* I can click "Delete" to permanently delete a Comment I have posted.
+* So that when I realize I shouldn't have publicly said something, I can easily remove it.

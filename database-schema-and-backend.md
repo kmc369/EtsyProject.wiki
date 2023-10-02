@@ -25,10 +25,10 @@
 1. POST /api/products/
 
 ### Creates a new product
-1. GET /api/characters/:id
+1. GET /api/products/:id
 
 ### Returns the information for one product
-1. PUT /api/character/:id
+1. PUT /api/products/:id
 
 ### Edits the information for one product
 1. DELETE /api/products/:id

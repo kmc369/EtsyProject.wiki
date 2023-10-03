@@ -19,8 +19,8 @@
 | userId      | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-| image       | file      | not null              |
-| image1      |file       | nullable              |
+| image       | String    | not null              |
+| image1      | String    | nullable              |
 * `userId` references `users` table
 
 

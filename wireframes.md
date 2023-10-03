@@ -1,5 +1,5 @@
 
-# Nav 
+# Landing 
 
 ![nav drawio](https://github.com/kmc369/EtsyProject/assets/71105289/96c0af79-272b-43f6-a856-fed5d9c692cf)
 
